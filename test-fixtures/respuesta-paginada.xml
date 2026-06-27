@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<partial-response><changes><update id="formBuscador:panelDescarga1"><![CDATA[<table id="formBuscador:panelDescarga1">algo</table>]]></update><update id="formBuscador:spinner"><![CDATA[<span>2</span>]]></update><update id="formBuscador:data1"><![CDATA[<span>paginador</span>]]></update><update id="formBuscador:panel"><![CDATA[<div id="formBuscador:panel"><div class="rf-p " id="formBuscador:repeat:10:j_idt455" style="width:100%; text-align:left;"><div class="rf-p-hdr " id="formBuscador:repeat:10:j_idt455_header"><table style="text-align:left;">
+<tbody>
+<tr>
+<td><input id="formBuscador:repeat:10:j_idt457" type="checkbox" name="formBuscador:repeat:10:j_idt457" title="Seleccione para descargar resolución" /></td>
+<td><span style="font-weight:bold">  Casación   </span></td>
+<td><span style="font-weight:bold">020782-2025</span></td>
+</tr>
+</tbody>
+</table>
+</div><div class="rf-p-b " id="formBuscador:repeat:10:j_idt455_body">
+							            <br />
+						                 <div class="row">
+				                                <div class="col-sm-4 marginb">
+				                                    <div class="col-md-12 txtbold">Pretensión/Delito:</div>
+				                                    <div class="col-md-12">Nulidad de Resolución Administrativa</div>
+				                                </div> 
+			                                <div class="col-sm-4 marginb">
+			                                    <div class="col-md-12 txtbold">Tipo Resolución:</div>
+			                                    <div class="col-md-12">Ejecutoria Suprema</div>
+			                                </div>
+			                                <div class="col-sm-4 marginb">
+			                                    <div class="col-md-12 txtbold">Fecha Resolución:</div>
+			                                    <div class="col-md-12">18/06/2026</div>
+			                                </div>
+			                            </div>
+						                <div class="row"> 
+				                                <div class="col-sm-4 marginb">
+				                                    <div class="col-md-12 txtbold">Sala Suprema:</div>
+				                                    <div class="col-md-12">Quinta Sala de Derecho Constitucional y Social Transitoria</div>
+				                                </div>
+	                							<div class="col-sm-8 marginb">
+				                                    <div class="col-md-12 txtbold">Norma de Derecho Interno:</div>
+				                                    <div class="col-md-12"></div>
+				                                </div>			                                
+			                            </div>    
+						                <div class="row">
+			                                <div class="col-sm-12 marginb">
+			                                    <div class="col-md-12 txtbold">Sumilla:</div>
+			                                    <div class="col-md-12">SUMILLA: La exigencia de objetividad y cuantificabilidad.</div>
+			                                </div>
+			                            </div>    
+						                <div class="row">
+			                                <div class="col-sm-12 marginb">
+			                                    <div class="col-md-12 txtbold">Palabras Clave:</div>
+			                                    <div class="col-md-12">valor en aduanas,Método de valoración,valor de transacción</div>
+			                                </div>
+			                            </div>    					                    
+						                <table>
+						                <tr>
+						                <td>
+						                		<a href="#" id="formBuscador:repeat:10:j_idt491" title="Ver"><img src="../imagen/btn-ver-ficha.png" /></a>
+						                </td>
+						                <td>  </td>
+						                <td>
+						                   <a href="/jurisprudenciaweb/ServletDescarga?uuid=3fbac1a3-5492-4abc-aa2d-578838cec50b">
+						                   		<img src="/jurisprudenciaweb/imagen/btn-ver-resolucion.png" class="social" />
+						                   </a> 
+						                </td>						          					                
+					              						                
+						                </tr>						                						             
+						                </table>  
+					                  	<div>			                             
+			                                   	  	                       			                              
+			                            </div></div></div> <div class="rf-p " id="formBuscador:repeat:11:j_idt455" style="width:100%; text-align:left;"><div class="rf-p-hdr " id="formBuscador:repeat:11:j_idt455_header"><table style="text-align:left;">
+<tbody>
+<tr>
+<td><input id="formBuscador:repeat:11:j_idt457" type="checkbox" name="formBuscador:repeat:11:j_idt457" title="Seleccione para descargar resolución" /></td>
+<td><span style="font-weight:bold">  Apelación   </span></td>
+<td><span style="font-weight:bold">034868-2025</span></td>
+</tr>
+</tbody>
+</table>
+</div><div class="rf-p-b " id="formBuscador:repeat:11:j_idt455_body">
+							            <br />
+						                 <div class="row">
+				                                <div class="col-sm-4 marginb">
+				                                    <div class="col-md-12 txtbold">Pretensión/Delito:</div>
+				                                    <div class="col-md-12">Acción de Amparo</div>
+				                                </div> 
+			                                <div class="col-sm-4 marginb">
+			                                    <div class="col-md-12 txtbold">Tipo Resolución:</div>
+			                                    <div class="col-md-12">Ejecutoria Suprema</div>
+			                                </div>
+			                                <div class="col-sm-4 marginb">
+			                                    <div class="col-md-12 txtbold">Fecha Resolución:</div>
+			                                    <div class="col-md-12">18/06/2026</div>
+			                                </div>
+			                            </div>
+						                <div class="row"> 
+				                                <div class="col-sm-4 marginb">
+				                                    <div class="col-md-12 txtbold">Sala Suprema:</div>
+				                                    <div class="col-md-12">Quinta Sala de Derecho Constitucional y Social Transitoria</div>
+				                                </div>
+	                							<div class="col-sm-8 marginb">
+				                                    <div class="col-md-12 txtbold">Norma de Derecho Interno:</div>
+				                                    <div class="col-md-12"></div>
+				                                </div>			                                
+			                            </div>    
+						                <div class="row">
+			                                <div class="col-sm-12 marginb">
+			                                    <div class="col-md-12 txtbold">Sumilla:</div>
+			                                    <div class="col-md-12"></div>
+			                                </div>
+			                            </div>    
+						                <div class="row">
+			                                <div class="col-sm-12 marginb">
+			                                    <div class="col-md-12 txtbold">Palabras Clave:</div>
+			                                    <div class="col-md-12"></div>
+			                                </div>
+			                            </div>    					                    
+						                <table>
+						                <tr>
+						                <td>
+						                		<a href="#" id="formBuscador:repeat:11:j_idt491" title="Ver"><img src="../imagen/btn-ver-ficha.png" /></a>
+						                </td>
+						                <td>  </td>
+						                <td>
+						                   <a href="/jurisprudenciaweb/ServletDescarga?uuid=ada82587-fcdb-40f5-8afd-834c2a0e7e93">
+						                   		<img src="/jurisprudenciaweb/imagen/btn-ver-resolucion.png" class="social" />
+						                   </a> 
+						                </td>						          					                
+					              						                
+						                </tr>						                						             
+						                </table>  
+					                  	<div>			                             
+			                                   	  	                       			                              
+			                            </div></div></div> </div>]]></update><update id="formBuscador:panelDescarga2"><![CDATA[<table id="formBuscador:panelDescarga2">algo</table>]]></update><update id="formBuscador:spinner2"><![CDATA[<span>2</span>]]></update><update id="formBuscador:data2"><![CDATA[<span>paginador2</span>]]></update><update id="j_idt703"><![CDATA[<span class="rf-msgs " id="j_idt703"></span>]]></update><update id="javax.faces.ViewState"><![CDATA[-7076319114153873442:-4754224543315382349]]></update><extension id="org.richfaces.extension"><complete>script-irrelevante</complete></extension></changes></partial-response>
